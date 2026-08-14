@@ -1,0 +1,17 @@
+{
+  "name": "driveguard",
+  "version": "1.0.0",
+  "description": "A privacy checkup for real files in a Google Drive folder you pick — reads only file names, types, and sharing metadata, never file contents.",
+  "private": true,
+  "type": "commonjs",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "googleapis": "^174.0.1"
+  }
+}
